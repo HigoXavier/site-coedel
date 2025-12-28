@@ -112,6 +112,7 @@ section {
   font-size: 3.5vw;
 }
 
+
 section.normal {
   background-color: white;
   color: black;
@@ -127,6 +128,11 @@ section.imagem > p {
   padding: 5px;
   background-color:  rgba(0, 0, 0, 0.253);
 }
+
+section > p {
+  padding-bottom: 2em;
+}
+
 
 footer {
   background-color: black;
